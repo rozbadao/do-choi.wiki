@@ -1,4 +1,4 @@
-**Khi cuộc sống của chúng ta ngày càng hiện đại thì các loại vật dụng  sửu dụng trong gia đình cũng ngày càng thông minh, tiện ích.**
+Khi cuộc sống của chúng ta ngày càng hiện đại thì các loại vật dụng  sửu dụng trong gia đình cũng ngày càng thông minh, tiện ích.
 
 Có thể nhận thấy, các thiết bị công nghệ thông minh, tiện ích cđã và đang mang đến vô số những lợi ích tích cực, nó giải phóng cho sức lực của đôi tay, giúp con người tiết kiệm được thời gian công sức để có cơ hội trải nghiệm, tận hưởng cuộc sống.
 
