@@ -8,7 +8,7 @@ So, without further ado, here is our list to find the best app to download video
 
 ![](https://image.ibb.co/gzDRy0/3.png)
 
-**The best YouTube video downloader APK **
+**The best YouTube video downloader APK**
 
 Our number one app to download video from YouTube is without doubt VidMate. This clever little thing is more than just an app to download videos from YouTube - it also allows you to stream more than 200 TV channels from around the world live on your device. VidMate is the ultimate app to download videos, and supports other popular video hosting platforms like Facebook, Instagram, Dailymotion, and more. 
 
