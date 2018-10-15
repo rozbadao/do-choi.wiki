@@ -73,3 +73,4 @@ Trên đây là một số thông tin chuyển nhượng đáng chú ý của gi
 
 Ngoài các bản tin về chuyển nhượng tại các giải đấu lớn như: giải Premier League, giải La Liga, giải Serie A, giải Ligue 1, giải Bundesliga, Cúp Liên đoàn Anh, Cúp nhà vua Tây Ban Nha, giải Ngoại hạng Anh, Cúp FA, Cúp C1,… chúng tôi còn cập nhật lịch thi đấu, kết quả các trận đấu, nhận định về các trận bóng sắp diễn ra và các link xem bóng đá trực tuyến.
  Các bạn có thể theo dõi nhiều nhận định về các trận đấu khác trên kết quả bóng đá Anh hôm nay và trên các bản tin thể thao được cập nhật hàng ngày.
+ab
