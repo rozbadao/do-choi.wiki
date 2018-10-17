@@ -2,7 +2,7 @@ Download videos from YouTube on Android for free with these top YouTube video do
 
 If you’re looking to download videos from YouTube, then these apps are the best choices for you. Around five billion videos are watched on YouTube every day, and the site has more than 1.3 billion active users. But where’s the fun if you can’t watch your favourite videos when you’re offline?
 
-**See details: https://www.facebook.com/apkfreedownloadtop1apk**
+**See details: https://www.facebook.com/apkfreedownloadtop1apk/**
 
 With YouTube video download APK apps, you can store as many HD videos or MP3 converts as your device can hold - plus more if you export them onto an external memory card. You never have to worry about being bored on a flight or long bus or train journey again. On top of this, some apps even allow you to stream live TV channels, or download videos from hundreds of other websites such as Facebook, Dailymotion and Vimeo. 
 
